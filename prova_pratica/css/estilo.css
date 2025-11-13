@@ -1,0 +1,39 @@
+body{
+    background-image: url('../imagens/goku.png');
+    background-color: indigo;
+    background-position: right top;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 30%;
+}
+
+h1 {
+    font-family: cursive;
+    border-style: dotted;
+    border-radius: 10px;
+    text-align: center;
+    color: goldenrod;
+    background-color: darkmagenta;
+}
+
+fieldset {
+    border: goldenrod;
+    border-style: solid;
+    border-radius: 10px;
+    padding: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+fieldset, legend, label {
+    color: white;
+}
+
+form, input, textarea {
+    resize: none;
+}
+
+.botao {
+    color: white;
+    background-color: purple;
+    cursor: pointer;
+}

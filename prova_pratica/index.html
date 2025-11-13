@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+    <h1>FORMULARIO SUPERAÇAIAJIN</h1>
+    <br>
+    <form id="dadospessoais">
+        <fieldset>
+            <legend>Dados pessoais:</legend>
+            <label for="name">Nome:</label><br>
+            <input type="text" name="name"><br><br>
+            <label for="age">Idade:</label><br>
+            <input type="number" name="age"><br><br>
+            <label for="tel">Telefone:</label><br>
+            <input type="tel" name="tel"><br><br>
+            <label for="address">Endereço:</label><br>
+            <input type="text" name="address"><br><br>
+            <label for="planet">Planeta de Origem:</label>
+            <select name="planetas" id="planet">
+                <option>Planeta Terra</option>
+                <option>Planeta NameK</option>
+                <option>Planeta Vegeta</option>
+                <option>Outros</option>
+            </select><br><br>
+        </fieldset>
+        <br>
+    </form>
+
+    <form id="dadosextras">
+        <fieldset>
+            <legend>Dados extras</legend>
+            <label for="race">Raça do Universo 7 preferida:</label>
+            <select name="country" id="race">
+                <option>Terráqueo</option>
+                <option>Sayajim</option>
+                <option>NameKuseijin</option>
+                <option>Androide</option>
+                <option>Outros</option>
+            </select><br><br>
+            <label for="work">Trabalho: </label>
+
+            <input type="radio" name="job" id="auto" value="auto">
+            <label for="job">Autônomo</label>
+
+            <input type="radio" name="job" id="emprega" value="emprega">
+            <label for="job">Empregado CLT</label>
+
+            <input type="radio" name="job" id="empresa" value="empresa">
+            <label for="job">Empresário</label>
+
+            <input type="radio" name="job" id="tipog" value="tipog">
+            <label for="job">Tipo Goku</label>
+        </fieldset>
+        <br>
+    </form>
+
+    <form id="açai">
+        <fieldset>
+            <legend>Seu açai é perfeito de que jeito?</legend>
+
+            <input type="checkbox" name="pure" id="puro" value="puro">
+            <label for="pure">Puro</label>
+
+            <input type="checkbox" name="banana" id="com_banana" value="com_banana">
+            <label for="banana">Com Banana</label>
+
+            <input type="checkbox" name="morango" id="com_morango" value="com_morango">
+            <label for="morango">Com Morango</label>
+
+            <input type="checkbox" name="granola" id="com_granola" value="com_granola">
+            <label for="granola">Com Granola</label>
+
+            <input type="checkbox" name="terra" id="gosto_terra" value="gosto_terre">
+            <label for="terra">Tem gosto de Terra</label>
+        </fieldset>
+        <br>
+    </form>
+
+    <form id="tamanho">
+        <fieldset>
+            <legend>Qual o tamanho preferido?</legend>
+            <input type="radio" name="copo" id="500ml" value="500ml">
+            <label for="copo">500ml</label>
+
+            <input type="radio" name="copo" id="300ml" value="300ml">
+            <label for="copo">300ml</label>
+
+            <input type="radio" name="copo" id="100ml" value="100ml">
+            <label for="copo">100ml</label>
+
+            <input type="radio" name="copo" id="casquinha" value="casquinha">
+            <label for="copo">Casquinha</label>
+
+            <input type="radio" name="copo" id="pergunta" value="pergunta">
+            <label for="copo">Qual parte do gosto de terra você não entendeu?</label>
+        </fieldset>
+        <br>
+    </form>
+
+    <fieldset>
+        <label for="observacao">Observações:</label>
+        <textarea id="observacao" rows="8" cols="210"></textarea>
+    </fieldset>
+
+    <br>
+    <button class="botao">ENVIAR</button>
+    <button class="botao">LIMPAR</button>
+</body>
+
+</html>
